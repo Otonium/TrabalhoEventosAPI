@@ -1,0 +1,6 @@
+@EventosAPI_HostAddress = http://localhost:5080
+
+GET {{EventosAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

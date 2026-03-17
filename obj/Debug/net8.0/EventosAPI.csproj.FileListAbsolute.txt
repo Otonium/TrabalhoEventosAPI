@@ -1,0 +1,8 @@
+C:\Users\47786092803\Desktop\EventosAPI\obj\Debug\net8.0\EventosAPI.csproj.AssemblyReference.cache
+C:\Users\47786092803\Desktop\EventosAPI\obj\Debug\net8.0\rpswa.dswa.cache.json
+C:\Users\47786092803\Desktop\EventosAPI\obj\Debug\net8.0\EventosAPI.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\47786092803\Desktop\EventosAPI\obj\Debug\net8.0\EventosAPI.AssemblyInfoInputs.cache
+C:\Users\47786092803\Desktop\EventosAPI\obj\Debug\net8.0\EventosAPI.AssemblyInfo.cs
+C:\Users\47786092803\Desktop\EventosAPI\obj\Debug\net8.0\EventosAPI.csproj.CoreCompileInputs.cache
+C:\Users\47786092803\Desktop\EventosAPI\obj\Debug\net8.0\EventosAPI.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\47786092803\Desktop\EventosAPI\obj\Debug\net8.0\EventosAPI.MvcApplicationPartsAssemblyInfo.cache
